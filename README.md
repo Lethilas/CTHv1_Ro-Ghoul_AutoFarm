@@ -98,7 +98,6 @@ CTH has been tested on both public and private servers to evaluate its farming p
 | :--- | :---: | :---: |
 | Level 1 → 1000 | Under 1 hour | Under 1 hour |
 | Level 1 → Max Level | 7 hours | 8 hours 20 minutes |
-| Bugs encountered during testing | None | None |
 
 > [!NOTE]
 > These results were recorded during internal testing in May 2026. Actual performance may vary depending on server conditions, game updates, hardware, and other factors.

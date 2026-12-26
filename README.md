@@ -1,21 +1,21 @@
 
 <div align="center">
 
-  <img src="./cth_logo.png" width="220" alt="CTH Logo">
+  <img src="./CTH.webp" width="260" alt="CTH Logo">
 
   # CTH — Ro-Ghoul Auto Farm
 
-  **Advanced automation. Optimized performance. Completely free.**
+  **Advanced Automation • Maximum Performance • Completely Free**
 
-  [![Version](https://img.shields.io/badge/Version-1.6.1-FF6600?style=for-the-badge)](https://github.com/Lethilas/CTHv1_Ro-Ghoul_AutoFarm)
-  ![Language](https://img.shields.io/badge/Language-Lua-000080?style=for-the-badge&logo=lua)
-  ![Price](https://img.shields.io/badge/Price-FREE-2EA44F?style=for-the-badge)
-  [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hUNp6VNA58)
+  [![Version](https://img.shields.io/badge/VERSION-1.6.1-FF6600?style=for-the-badge&labelColor=111111)](https://github.com/Lethilas/CTHv1_Ro-Ghoul_AutoFarm)
+  ![Lua](https://img.shields.io/badge/LANGUAGE-LUA-FF6600?style=for-the-badge&logo=lua&labelColor=111111)
+  ![Free](https://img.shields.io/badge/PRICE-FREE-FF6600?style=for-the-badge&labelColor=111111)
+  [![Discord](https://img.shields.io/badge/DISCORD-JOIN-FF6600?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111)](https://discord.gg/hUNp6VNA58)
 
-  ![Stars](https://img.shields.io/github/stars/Lethilas/CTHv1_Ro-Ghoul_AutoFarm?style=flat-square&color=FF6600)
-  ![Last Commit](https://img.shields.io/github/last-commit/Lethilas/CTHv1_Ro-Ghoul_AutoFarm?style=flat-square&color=FF6600)
+  ![Stars](https://img.shields.io/github/stars/Lethilas/CTHv1_Ro-Ghoul_AutoFarm?style=flat-square&color=FF6600&labelColor=111111)
+  ![Last Commit](https://img.shields.io/github/last-commit/Lethilas/CTHv1_Ro-Ghoul_AutoFarm?style=flat-square&color=FF6600&labelColor=111111)
 
-  **[Features](#-features) • [Benchmarks](#-performance-benchmarks) • [Changelog](#-latest-update) • [Roadmap](#-roadmap) • [Discord](https://discord.gg/hUNp6VNA58)**
+  **[Features](#-features) • [Benchmarks](#-performance-benchmarks) • [Changelog](#-latest-update) • [Roadmap](#-roadmap)**
 
 </div>
 
